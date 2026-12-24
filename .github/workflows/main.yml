@@ -27,4 +27,3 @@ jobs:
         with:
           push: true
           tags: ${{ secrets.DOCKER_USERNAME }}/myapp:latest
-```[cite: 12, 19]
